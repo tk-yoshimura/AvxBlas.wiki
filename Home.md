@@ -1,1 +1,4 @@
-Welcome to the AvxBlas wiki!
+## Operations
+
+[Elementwise](https://github.com/tk-yoshimura/AvxBlas/wiki/Elementwise)  
+[Vectorwise](https://github.com/tk-yoshimura/AvxBlas/wiki/Vectorwise)
