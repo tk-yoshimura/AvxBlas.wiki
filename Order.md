@@ -14,3 +14,8 @@ Order.___(uint n, uint items, uint stride, Array<T> x, Array<T> y);
 |stride|uint|stride of x,y|||
 |x|Array|input|(n, items, stride)||
 |y|Array|output|(n, items, stride)|y &ne; x|
+
+## Operations
+
+|operation|type|formula|note|
+|---|---|---|---|
