@@ -1,4 +1,4 @@
-# AvxBLAS Reference Guide
+# AvxBlas Reference Guide
 
 ## Basic Operation
 
