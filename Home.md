@@ -23,6 +23,9 @@
 [Convolution3D](https://github.com/tk-yoshimura/AvxBlas/wiki/Convolution3D)  
 
 ## Pooling
+[Pool1D](https://github.com/tk-yoshimura/AvxBlas/wiki/Pool1D)  
+[Pool2D](https://github.com/tk-yoshimura/AvxBlas/wiki/Pool2D)  
+[Pool3D](https://github.com/tk-yoshimura/AvxBlas/wiki/Pool3D)  
 
 ## Zooming
 
