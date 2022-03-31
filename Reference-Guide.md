@@ -1,5 +1,3 @@
-AvxBlas Reference Guide
-
 ### Elementwise
 
 ```csharp
