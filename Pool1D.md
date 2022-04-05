@@ -6,7 +6,7 @@ Pool1D.MaxPooling(uint n, uint c, uint iw,
                   Array<T> x, Array<T> y);
 Pool1D.MaxUnpooling(uint n, uint c, uint iw, 
                   uint sx, uint kw,
-                  Array<T> y, Array<T> dy, Array<T> dx);
+                  Array<T> x, Array<T> y, Array<T> dy, Array<T> dx);
 Pool1D.AveragePooling(uint n, uint c, uint iw, 
                   uint sx, uint kw,
                   Array<T> x, Array<T> y);
@@ -27,3 +27,7 @@ Pool1D.AverageUnpooling(uint n, uint c, uint iw,
 |kw|uint|kernel width|||
 |x/dx|Array|input/output|(n, iw, ic)|x &ne; y, dx &ne; dy|
 |y/dy|Array|output/input|(n, ow, oc)|ow = floor((iw - 1) / sx) + 1|
+
+## Indexing
+
+![PoolIndexing](https://github.com/tk-yoshimura/AvxBlas/wiki/figures/pool_indexing.svg)

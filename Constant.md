@@ -19,3 +19,4 @@ Constant.___(uint n, Array<T> x, T c, Array<T> y);
 |operation|type|formula|note|
 |---|---|---|---|
 |add|float, double|y=x+c||
+|mul|float, double|y=x*c||

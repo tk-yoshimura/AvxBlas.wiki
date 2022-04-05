@@ -6,7 +6,7 @@ Pool2D.MaxPooling(uint n, uint c, uint iw, uint ih,
                   Array<T> x, Array<T> y);
 Pool2D.MaxUnpooling(uint n, uint c, uint iw, uint ih, 
                   uint sx, uint sy, uint kw, uint kh,
-                  Array<T> y, Array<T> dy, Array<T> dx);
+                  Array<T> x, Array<T> y, Array<T> dy, Array<T> dx);
 Pool2D.AveragePooling(uint n, uint c, uint iw, uint ih, 
                   uint sx, uint sy, uint kw, uint kh,
                   Array<T> x, Array<T> y);
@@ -30,3 +30,7 @@ Pool2D.AverageUnpooling(uint n, uint c, uint iw, uint ih,
 |kh|uint|kernel height|||
 |x/dx|Array|input/output|(n, iw, ic)|x &ne; y, dx &ne; dy|
 |y/dy|Array|output/input|(n, ow, oc)|ow = floor((iw - 1) / sx) + 1 <br/> oh = floor((ih - 1) / sy) + 1|
+
+## Indexing
+
+![PoolIndexing](https://github.com/tk-yoshimura/AvxBlas/wiki/figures/pool_indexing.svg)
