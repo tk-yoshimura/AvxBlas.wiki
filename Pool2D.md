@@ -28,8 +28,8 @@ Pool2D.AverageUnpooling(uint n, uint c, uint iw, uint ih,
 |sy|uint|stride y coord|||
 |kw|uint|kernel width|||
 |kh|uint|kernel height|||
-|x/dx|Array|input/output|(n, iw, ic)|x &ne; y, dx &ne; dy|
-|y/dy|Array|output/input|(n, ow, oc)|ow = floor((iw - 1) / sx) + 1 <br/> oh = floor((ih - 1) / sy) + 1|
+|x/dx|Array|input/output|(n, ih, iw, ic)|x &ne; y, dx &ne; dy|
+|y/dy|Array|output/input|(n, oh, ow, oc)|ow = floor((iw - 1) / sx) + 1 <br/> oh = floor((ih - 1) / sy) + 1|
 
 ## Indexing
 

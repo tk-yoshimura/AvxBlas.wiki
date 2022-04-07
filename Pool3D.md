@@ -31,8 +31,8 @@ Pool3D.AverageUnpooling(uint n, uint c, uint iw, uint ih, uint id,
 |kw|uint|kernel width|||
 |kh|uint|kernel height|||
 |kd|uint|kernel depth|||
-|x/dx|Array|input/output|(n, iw, ic)|x &ne; y, dx &ne; dy|
-|y/dy|Array|output/input|(n, ow, oc)|o_ = floor((i_ - 1) / s_) + 1|
+|x/dx|Array|input/output|(n, id, ih, iw, ic)|x &ne; y, dx &ne; dy|
+|y/dy|Array|output/input|(n, od, oh, ow, oc)|o_ = floor((i_ - 1) / s_) + 1|
 
 ## Indexing
 
