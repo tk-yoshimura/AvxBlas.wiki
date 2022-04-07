@@ -13,7 +13,9 @@
 
 ## Permutation
 [Order](https://github.com/tk-yoshimura/AvxBlas/wiki/Order)  
-[Transform](https://github.com/tk-yoshimura/AvxBlas/wiki/Transform)
+[Transform](https://github.com/tk-yoshimura/AvxBlas/wiki/Transform)  
+[PixelShuffle2D](https://github.com/tk-yoshimura/AvxBlas/wiki/PixelShuffle2D)  
+[PixelShuffle3D](https://github.com/tk-yoshimura/AvxBlas/wiki/PixelShuffle3D)  
 
 ## Affine  
 [Affine](https://github.com/tk-yoshimura/AvxBlas/wiki/Affine)  
@@ -27,11 +29,19 @@
 [Pool2D](https://github.com/tk-yoshimura/AvxBlas/wiki/Pool2D)  
 [Pool3D](https://github.com/tk-yoshimura/AvxBlas/wiki/Pool3D)  
 
-## Zooming
+## Sampling
+[Upsample1D](https://github.com/tk-yoshimura/AvxBlas/wiki/Upsample1D)  
+[Upsample2D](https://github.com/tk-yoshimura/AvxBlas/wiki/Upsample2D)  
+[Upsample3D](https://github.com/tk-yoshimura/AvxBlas/wiki/Upsample3D)  
+[Downsample1D](https://github.com/tk-yoshimura/AvxBlas/wiki/Downsample1D)  
+[Downsample2D](https://github.com/tk-yoshimura/AvxBlas/wiki/Downsample2D)  
+[Downsample3D](https://github.com/tk-yoshimura/AvxBlas/wiki/Downsample3D)  
 
 ## Padding
 
 ## Trimming
+
+## Vectorize
 
 ## Randomize
 
