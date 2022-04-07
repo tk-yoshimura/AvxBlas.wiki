@@ -1,8 +1,8 @@
 ## Usage
 
 ```csharp
-PixelShuffle3D.SpaceToChannel(uint n, uint c, uint iw, uint ih, uint s, Array<T> xs, Array<T> yc);
-PixelShuffle3D.ChannelToSpace(uint n, uint c, uint iw, uint ih, uint s, Array<T> xc, Array<T> ys);
+PixelShuffle3D.SpaceToChannel(uint n, uint c, uint iw, uint ih, uint id, uint s, Array<T> xs, Array<T> yc);
+PixelShuffle3D.ChannelToSpace(uint n, uint c, uint iw, uint ih, uint id, uint s, Array<T> xc, Array<T> ys);
 ```
 
 ## Parameter
