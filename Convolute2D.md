@@ -1,15 +1,15 @@
 ## Usage
 
 ```csharp
-Convolution2D.Forward(uint n, uint ic, uint oc, uint iw, uint ih, uint kw, uint kh, 
-                      PadMode padmode, 
-                      Array<T> x, Array<T> w, Array<T> y);
-Convolution2D.BackwardData(uint n, uint ic, uint oc, uint iw, uint ih, uint kw, uint kh, 
-                      PadMode padmode, 
-                      Array<T> dy, Array<T> w, Array<T> dx);
-Convolution2D.BackwardFilter(uint n, uint ic, uint oc, uint iw, uint ih, uint kw, uint kh, 
-                      PadMode padmode, 
-                      Array<T> x, Array<T> dy, Array<T> dw);
+Convolute2D.Forward(uint n, uint ic, uint oc, uint iw, uint ih, uint kw, uint kh, 
+                    PadMode padmode, 
+                    Array<T> x, Array<T> w, Array<T> y);
+Convolute2D.BackwardData(uint n, uint ic, uint oc, uint iw, uint ih, uint kw, uint kh, 
+                    PadMode padmode, 
+                    Array<T> dy, Array<T> w, Array<T> dx);
+Convolute2D.BackwardFilter(uint n, uint ic, uint oc, uint iw, uint ih, uint kw, uint kh, 
+                    PadMode padmode, 
+                    Array<T> x, Array<T> dy, Array<T> dw);
 ```
 
 ## Parameter

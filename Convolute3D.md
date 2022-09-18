@@ -1,15 +1,15 @@
 ## Usage
 
 ```csharp
-Convolution3D.Forward(uint n, uint ic, uint oc, uint iw, uint ih, uint id, uint kw, uint kh, uint kd, 
-                      PadMode padmode, 
-                      Array<T> x, Array<T> w, Array<T> y);
-Convolution3D.BackwardData(uint n, uint ic, uint oc, uint iw, uint ih, uint id, uint kw, uint kh, uint kd, 
-                      PadMode padmode, 
-                      Array<T> dy, Array<T> w, Array<T> dx);
-Convolution3D.BackwardFilter(uint n, uint ic, uint oc, uint iw, uint ih, uint id, uint kw, uint kh, uint kd, 
-                      PadMode padmode, 
-                      Array<T> x, Array<T> dy, Array<T> dw);
+Convolute3D.Forward(uint n, uint ic, uint oc, uint iw, uint ih, uint id, uint kw, uint kh, uint kd, 
+                    PadMode padmode, 
+                    Array<T> x, Array<T> w, Array<T> y);
+Convolute3D.BackwardData(uint n, uint ic, uint oc, uint iw, uint ih, uint id, uint kw, uint kh, uint kd, 
+                    PadMode padmode, 
+                    Array<T> dy, Array<T> w, Array<T> dx);
+Convolute3D.BackwardFilter(uint n, uint ic, uint oc, uint iw, uint ih, uint id, uint kw, uint kh, uint kd, 
+                    PadMode padmode, 
+                    Array<T> x, Array<T> dy, Array<T> dw);
 ```
 
 ## Parameter
