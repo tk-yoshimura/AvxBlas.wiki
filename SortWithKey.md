@@ -8,8 +8,8 @@ Permutate.SortWithKey(uint n, uint s, Array<T> k, Array<U> v, SortOrder order, S
 
 |parameter|type|note|shape|condition|
 |---|---|---|---|---|
-|T|float or double|type|||
-|U|int or long|type|||
+|T|float or double|key type|||
+|U|int or long|value type|||
 |n|uint|batches|||
 |s|uint|sorting counts|||
 |y|Array|output|(n, s)||
