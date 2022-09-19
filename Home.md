@@ -12,7 +12,8 @@
 [Aggregate](https://github.com/tk-yoshimura/AvxBlas/wiki/Aggregate)  
 
 ## Permutation
-[Order](https://github.com/tk-yoshimura/AvxBlas/wiki/Order)  
+[Sort](https://github.com/tk-yoshimura/AvxBlas/wiki/Sort)  
+[SortWithKey](https://github.com/tk-yoshimura/AvxBlas/wiki/SortWithKey)  
 
 ## Transform
 [Transform](https://github.com/tk-yoshimura/AvxBlas/wiki/Transform)  
