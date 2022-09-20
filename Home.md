@@ -14,6 +14,7 @@
 ## Permutate
 [Sort](https://github.com/tk-yoshimura/AvxBlas/wiki/Sort)  
 [SortWithKey](https://github.com/tk-yoshimura/AvxBlas/wiki/SortWithKey)  
+[Flip](https://github.com/tk-yoshimura/AvxBlas/wiki/Flip)  
 
 ## Transform
 [Transform](https://github.com/tk-yoshimura/AvxBlas/wiki/Transform)  

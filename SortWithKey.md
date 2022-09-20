@@ -12,6 +12,7 @@ Permutate.SortWithKey(uint n, uint s, Array<T> k, Array<U> v, SortOrder order, S
 |U|int or long|value type||sizeof(T)=sizeof(U)|
 |n|uint|batches|||
 |s|uint|sorting counts|||
-|y|Array|output|(n, s)||
+|k|Array|key input/output|(n, s)||
+|v|Array|value input/output|(n, s)||
 |order|SortOrder|||Ascending,Descending|
 |nan_mode|SortNaNMode|||MinimizeNaN,MaximizeNaN|
