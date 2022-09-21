@@ -1,7 +1,7 @@
 ## Usage
 
 ```csharp
-Transform.Transpose(uint n, uint r, uint s, uint stride, Array<T> x, Array<T> y);
+Permutate.Transpose(uint n, uint r, uint s, uint stride, Array<T> x, Array<T> y);
 ```
 
 ## Parameter

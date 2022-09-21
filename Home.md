@@ -15,9 +15,7 @@
 [Sort](https://github.com/tk-yoshimura/AvxBlas/wiki/Sort)  
 [SortWithKey](https://github.com/tk-yoshimura/AvxBlas/wiki/SortWithKey)  
 [Flip](https://github.com/tk-yoshimura/AvxBlas/wiki/Flip)  
-
-## Transform
-[Transform](https://github.com/tk-yoshimura/AvxBlas/wiki/Transform)  
+[Transpose](https://github.com/tk-yoshimura/AvxBlas/wiki/Transpose)  
 
 ## PixelShuffle
 [PixelShuffle2D](https://github.com/tk-yoshimura/AvxBlas/wiki/PixelShuffle2D)  
