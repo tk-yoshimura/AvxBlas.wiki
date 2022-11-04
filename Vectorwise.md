@@ -1,6 +1,7 @@
 ## Usage
 
 ```csharp
+Vectorwise.___(uint n, uint stride, Array<T> x, Array<T> y);
 Vectorwise.___(uint n, uint stride, Array<T> v, Array<T> y);
 Vectorwise.___(uint n, uint stride, Array<T> x, Array<T> v, Array<T> y);
 ```
@@ -22,3 +23,4 @@ Vectorwise.___(uint n, uint stride, Array<T> x, Array<T> v, Array<T> y);
 |---|---|---|---|
 |add|float, double|y=x+v||
 |fill|float, double|y=v||
+|softmax|float, double|y=softmax(x)||
