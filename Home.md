@@ -55,3 +55,6 @@
 
 ## Util
 [Util](https://github.com/tk-yoshimura/AvxBlas/wiki/Util)  
+
+## NotImplemented
+[NotImplemented](https://github.com/tk-yoshimura/AvxBlas/wiki/NotImplemented)  
