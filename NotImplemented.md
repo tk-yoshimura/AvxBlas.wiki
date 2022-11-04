@@ -1,9 +1,7 @@
 # AvxBlas NotImplemented List
 
 ## Top Priority
-Cast.***  
 Elementwise.***  
-Aggregate.Average  
 Aggregate.Argmax  
 Aggregate.Argmin  
 Boolean.***  
@@ -14,6 +12,9 @@ Vectorwise.Hardmax
 Stride1D.***  
 Stride2D.***  
 Stride3D.***  
-Rad.***  
+Pad.***  
 Trim.***  
 Randomize.***  
+Convolute1D.*** double  
+Convolute2D.*** double  
+Convolute3D.*** double  

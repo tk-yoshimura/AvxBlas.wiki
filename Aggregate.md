@@ -20,4 +20,6 @@ Aggregate.___(uint n, uint samples, uint stride, Array<T> x, Array<T> y);
 |operation|type|formula|note|
 |---|---|---|---|
 |sum|float, double|y=&Sigma;_stride x||
+|average|float, double|y=(&Sigma;_stride x)/samples||
 |max|float, double|y=Max_stride x||
+|min|float, double|y=Min_stride x||

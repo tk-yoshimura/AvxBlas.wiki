@@ -52,6 +52,7 @@
 ## Randomize
 
 ## Cast
+[Cast](https://github.com/tk-yoshimura/AvxBlas/wiki/Cast)  
 
 ## Util
 [Util](https://github.com/tk-yoshimura/AvxBlas/wiki/Util)  
