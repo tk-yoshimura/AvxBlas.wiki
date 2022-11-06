@@ -7,6 +7,9 @@ Aggregate.Argmin
 Boolean.***  
 
 ## Procrastinate
+Convolute1D.*** double  
+Convolute2D.*** double  
+Convolute3D.*** double  
 Vectorwise.Index  
 Vectorwise.Hardmax  
 Stride1D.***  
@@ -15,6 +18,3 @@ Stride3D.***
 Pad.***  
 Trim.***  
 Randomize.***  
-Convolute1D.*** double  
-Convolute2D.*** double  
-Convolute3D.*** double  
