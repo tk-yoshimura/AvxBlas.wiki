@@ -23,3 +23,5 @@ Aggregate.___(uint n, uint samples, uint stride, Array<T> x, Array<T> y);
 |average|float, double|y=(&Sigma;_stride x)/samples||
 |max|float, double|y=Max_stride x||
 |min|float, double|y=Min_stride x||
+|argmax|float,double/int|y=argmax_stride x||
+|argmin|float,double/int|y=argmin_stride x||

@@ -2,8 +2,6 @@
 
 ## Top Priority
 Elementwise.***  
-Aggregate.Argmax  
-Aggregate.Argmin  
 Boolean.***  
 
 ## Procrastinate
