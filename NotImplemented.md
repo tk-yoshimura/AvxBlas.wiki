@@ -1,7 +1,6 @@
 # AvxBlas NotImplemented List
 
 ## Top Priority
-Elementwise.***  
 Boolean.***  
 
 ## Procrastinate
