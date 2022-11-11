@@ -1,7 +1,7 @@
 ## Usage
 
 ```csharp
-Permutate.SortWithKey(uint n, uint s, Array<T> k, Array<U> v, SortOrder order, SortNaNMode nan_mode);
+Permutate.SortWithKey(uint n, uint s, Array<T> k, Array<U> v, SortOrder order, SortNanMode nan_mode);
 ```
 
 ## Parameter
@@ -15,4 +15,4 @@ Permutate.SortWithKey(uint n, uint s, Array<T> k, Array<U> v, SortOrder order, S
 |k|Array|key input/output|(n, s)||
 |v|Array|value input/output|(n, s)||
 |order|SortOrder|||Ascending,Descending|
-|nan_mode|SortNaNMode|||MinimizeNaN,MaximizeNaN|
+|nan_mode|SortNanMode|||MinimizeNaN,MaximizeNaN|

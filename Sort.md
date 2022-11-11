@@ -1,7 +1,7 @@
 ## Usage
 
 ```csharp
-Permutate.Sort(uint n, uint s, Array<T> y, SortOrder order, SortNaNMode nan_mode);
+Permutate.Sort(uint n, uint s, Array<T> y, SortOrder order, SortNanMode nan_mode);
 ```
 
 ## Parameter
@@ -13,4 +13,4 @@ Permutate.Sort(uint n, uint s, Array<T> y, SortOrder order, SortNaNMode nan_mode
 |s|uint|sorting counts|||
 |y|Array|input/output|(n, s)||
 |order|SortOrder|||Ascending,Descending|
-|nan_mode|SortNaNMode|||MinimizeNaN,MaximizeNaN|
+|nan_mode|SortNanMode|||MinimizeNaN,MaximizeNaN|
